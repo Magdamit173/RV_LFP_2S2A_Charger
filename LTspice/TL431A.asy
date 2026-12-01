@@ -1,0 +1,17 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal -96 -40 96 40
+WINDOW 0 0 -40 Bottom 2
+SYMATTR Prefix X
+SYMATTR Value TL431A
+SYMATTR ModelFile TL431A.lib
+WINDOW 3 0 40 Top 2
+PIN -96 0 LEFT 8
+PINATTR PinName Ref
+PINATTR SpiceOrder 1
+PIN 96 -16 RIGHT 8
+PINATTR PinName Anode
+PINATTR SpiceOrder 2
+PIN 96 16 RIGHT 8
+PINATTR PinName Cathode
+PINATTR SpiceOrder 3
